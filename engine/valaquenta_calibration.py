@@ -214,7 +214,7 @@ ENGINES: Dict[str, Dict[str, Any]] = {
 
     # ── problems & proofs ─────────────────────────────────────────────
     'bao_mass_gap': dict(
-        object='the mass gap Δ = 0.0007073575 = 1/(1000√2)',
+        object="the onset residue Δ = 0.0007073575 (called 'the mass gap' in the retired bao_mass_gap engine; ACA-001) = 1/(1000√2) to 3 s.f.",
         op='the residue of the BAO spectral decomposition', tier=3, root='ADD',
         tree='MINGLING', kind='DEFINITIONAL',
         deficit='why 10³ in 1/(1000√2)? (the 1/√2 is the σ=½ symmetry; the 10³ '

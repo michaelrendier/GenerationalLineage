@@ -21,7 +21,7 @@ General spectral decomposition — **not tied to the sedenion framework.**
 processes (`pathway_decomposition`), units (`unit_lineage_decompose`) and the
 sieve (`sieve_recurrence`). This module adds the missing one: factoring a
 **signal into its wavelengths**, with the leftover reported as the residual —
-the same "what no component absorbs" reading the BAO mass gap uses, made general.
+the same "what no component absorbs" reading the rounding residue Δ of d* (ACA-001) uses, made general.
 
     signal            = the composite
     each spectral line = an irreducible wavelength factor  (a leaf)
