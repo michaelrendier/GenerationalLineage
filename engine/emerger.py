@@ -58,7 +58,7 @@ Cross-references:
     engine/add_scale_sign.py   -- CAMSHAFT / BRACKET: firing order at tier 0
     ValaQuenta/modules/emerger -- the same engine, ValaQuenta Full-Engine-Protocol build
     SedenionSpectralRelativity/emerger_spectrum.py -- the sedenion-focused spectrograph
-    TuringStack/the_emerger.py -- the first numpy prototype
+    TuringStack/references/the_emerger.py -- the first numpy prototype
 """
 
 from __future__ import annotations

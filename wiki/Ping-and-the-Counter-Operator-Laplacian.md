@@ -27,7 +27,7 @@ counter-operators permutatively and returns: `factored`, `factors`, `regime`,
 ## The RSA-hardness counter-operators
 
 Each counters one hardness and sits at one point of
-`TuringStack/references/logistic_bifurcation_RSA.png` v2:
+`TuringStack/references/rsa/logistic_bifurcation_RSA.png` v2:
 
 | counter-operator | counters | bifurcation point | cost |
 |---|---|---|---|
