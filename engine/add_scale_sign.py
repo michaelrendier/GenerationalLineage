@@ -24,7 +24,7 @@ terminates on — here it is an object you can hold, not just a label.
 
 Standalone port per this repo's module-independence convention (cf.
 `lineage.py` `ring_chart_gamma` / ValaQuenta's own copy) — NOT a cross-repo
-import of `ValaQuenta.modules.add_scale_sign`. Same maths, verified the same
+import of `ValaQuenta.engines.foundations.add_scale_sign`. Same maths, verified the same
 way (round-trip 1e-12, fold = tanh, firing defect = (g−1)·ln s exactly).
 
 Generalized equation:  u = Σ_k [ g_k·ln s_k + a_k ] ,  Γ = tanh(u/2).
@@ -182,7 +182,7 @@ class ASSWord:
     def gamma(self) -> float:          return self.source.gamma()
 
     # ── the Long Path's own memory — set-membership over the trajectory ──
-    # 2026-09-27, mirrored from ValaQuenta.modules.add_scale_sign (module-
+    # 2026-09-27, mirrored from ValaQuenta.engines.foundations.add_scale_sign (module-
     # independence convention: same maths, ported not imported). Recaman's
     # defining rule flips between its two branches on a SET-MEMBERSHIP
     # test against its own prior history, not a fixed threshold -- this
