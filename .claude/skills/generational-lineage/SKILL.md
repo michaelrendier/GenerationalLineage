@@ -309,7 +309,7 @@ descends from ADD (the summation) of SCALE-rotated terms (`x^rho`, tier
 **The tilt-vs-wobble claim — a live §6 MATHS fault, caught, not avoided.**
 Before this toolset existed, a "minimum information -> tilt = wobble"
 argument was made by parsimony alone (no new free quantity needed). Tested
-directly (`ValaQuenta/modules/spectral_primes/maths.py::
+directly (`ValaQuenta/engines/riemann_and_primes/spectral_primes/maths.py::
 tilt_vs_wobble_correlation`): correlation ~0.037, essentially zero. Both
 sides were measured; they disagree. Per §6, that is a **MATHS fault**, not
 a CODE fault (the check ran correctly) and not a METHOD error (the

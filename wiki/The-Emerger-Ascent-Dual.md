@@ -9,7 +9,7 @@ float only at the output boundary. 14/14 exact self-checks.
 Cody, 2026-09-01: *"factoral is the generalized, Spectral is Sedenion
 focused."* This module is the generalized half. The sedenion-focused
 spectrograph (SVG, prime channels) is `SedenionSpectralRelativity/emerger_spectrum.py`.
-The ValaQuenta Full-Engine-Protocol build is `ValaQuenta/modules/emerger/`.
+The ValaQuenta Full-Engine-Protocol build is `ValaQuenta/engines/sedenion_algebra/emerger/`.
 
 ---
 
@@ -88,5 +88,5 @@ Full write-up: [`Ping-and-the-Counter-Operator-Laplacian.md`](Ping-and-the-Count
 
 `engine/lineage.py` (descent) · `engine/spectral.py` ("spectral analysis IS
 factoral decomposition") · `engine/add_scale_sign.py` (`CAMSHAFT` / `BRACKET`)
-· `ValaQuenta/modules/box_kite` (the exact PSL(2,7) ZD geometry; G₂ is the
-blow-up) · `ValaQuenta/modules/emerger` · `SedenionSpectralRelativity/emerger_spectrum.py`.
+· `ValaQuenta/engines/sedenion_algebra/box_kite` (the exact PSL(2,7) ZD geometry; G₂ is the
+blow-up) · `ValaQuenta/engines/sedenion_algebra/emerger` · `SedenionSpectralRelativity/emerger_spectrum.py`.

@@ -140,7 +140,7 @@ automatically.
 | `EQUATION_INDEX` lookup | 3 (a derived narrowing, not a primitive) | the exponent vector itself | HOLDS on the 16 signatures currently tabled |
 
 **No new generator required.** Units are a third — now, with
-`ValaQuenta/modules/units/`'s `EQUATION_INDEX`, a fourth-domain-adjacent —
+`ValaQuenta/engines/foundations/units/`'s `EQUATION_INDEX`, a fourth-domain-adjacent —
 application of decomposition machinery this engine already had, not a new
 mechanism.
 

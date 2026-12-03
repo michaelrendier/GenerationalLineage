@@ -11,7 +11,7 @@ the decomposer suite, and the fast inverse square root as its worked example.
 `ASS_BRACKET`. Tool: `engine/tools.py` `report_add_scale_sign()`.
 
 Standalone port per the module-independence convention — not a cross-repo
-import. Same maths as `ValaQuenta/modules/add_scale_sign/`, verified the same
+import. Same maths as `ValaQuenta/engines/foundations/add_scale_sign/`, verified the same
 way.
 
 ---

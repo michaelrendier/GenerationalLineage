@@ -117,7 +117,7 @@ order of emergence. Pure stdlib, `Fraction`-exact ZD tests, 14/14 self-checks.
 `bracketings_for(dim)` generalises past the sedenion. Wired into
 `engine/__init__.py`; `wiki/The-Emerger-Ascent-Dual.md`. The Sedenion-focused
 spectrograph is `SedenionSpectralRelativity/emerger_spectrum.py`; the
-Full-Engine-Protocol build is `ValaQuenta/modules/emerger/`.
+Full-Engine-Protocol build is `ValaQuenta/engines/sedenion_algebra/emerger/`.
 
 v2.10 (2026-08-28) — GENERAL SPECTRAL DECOMPOSITION (`engine/spectral.py`, §4.13)
 + SHAPE-MATCH DECOMPOSERS (`decompose_h_rb_hat`, `shape_diff_navier_stokes` in

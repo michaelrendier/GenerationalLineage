@@ -118,7 +118,7 @@ def report_factoral_lineage(verbose: bool = True):
 
 
 def _load_box_kite_maths():
-    """Reach ValaQuenta/modules/box_kite/maths.py DIRECTLY, by file path --
+    """Reach ValaQuenta/engines/sedenion_algebra/box_kite/maths.py DIRECTLY, by file path --
     not via `import box_kite`, which pulls in box_kite/tools.py's
     `from ...engine.registry import ...` (a relative import that only
     resolves inside the full ainulindale_engine package tree). maths.py

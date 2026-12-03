@@ -18,7 +18,7 @@ GenerationalLineage.engine.bracketing_firing_order
 THE BRACKETING ENGINE, THE FIRING ORDER ENGINE, AND SET MEMBERSHIP --
 standalone port, this repo's module-independence convention (cf.
 `engine/add_scale_sign.py`'s own note) -- same maths, ported not imported
-from ValaQuenta.modules.bracketing_firing_order.
+from ValaQuenta.engines.foundations.bracketing_firing_order.
 
 Three general-purpose, domain-independent tools -- not tied to
 `add_scale_sign`'s 3 generators specifically, though that engine (and its
@@ -427,7 +427,7 @@ def component_plan(a, policy=policy_written, lo=0, hi=None):
 
 
 # ── the four orderings of brackets, and the evolving vector (ported from
-#    ValaQuenta.modules.bracketing_firing_order 0.2, tool 4) ────────────────
+#    ValaQuenta.engines.foundations.bracketing_firing_order 0.2, tool 4) ────────────────
 def _matvec(M, x):
     return tuple(sum((m * v for m, v in zip(row, x)), F(0)) for row in M)
 

@@ -19,7 +19,7 @@ SPECTRAL PRIMES — the spin/wobble split read as decomposition vs emerger.
 
 Born 2026-09-26 from the theta(t)-rotation construction (RiemannHypothesis
 Proof/ADDENDUM_toroidal_theta_structure_2026-09-25.md) and its own live
-follow-up (ValaQuenta/modules/spectral_primes/). The split turns out to
+follow-up (ValaQuenta/engines/riemann_and_primes/spectral_primes/). The split turns out to
 already have this engine's own two-jurisdiction shape:
 
 SPIN (major loop, theta'(t)) is the smooth, non-resonant carrier rate —
@@ -39,7 +39,7 @@ The zero table below is a small, literal, embedded set of known Riemann
 zero imaginary parts (computed once via mpmath, dps=20, and frozen here as
 data — not re-derived at import time). This toolset does NOT reproduce the
 tilt-vs-wobble correlation test or the Real-Tilt/Axis crossing check from
-ValaQuenta/modules/spectral_primes/maths.py — those need a full
+ValaQuenta/engines/riemann_and_primes/spectral_primes/maths.py — those need a full
 arbitrary-sigma zeta evaluation, which needs mpmath, which this repo's
 independence convention excludes. Those two results live in ValaQuenta;
 this toolset carries only the two pieces that are honestly stdlib-only:
@@ -162,7 +162,7 @@ def verify() -> Dict[str, Any]:
                  "tilt-vs-wobble correlation (REFUTED AS TESTED, corr~0.037) "
                  "and the Real-Tilt/Axis crossing (pinned at sigma=0.5 to "
                  "machine precision, 5 zeros tested) -- both in "
-                 "ValaQuenta/modules/spectral_primes/maths.py."),
+                 "ValaQuenta/engines/riemann_and_primes/spectral_primes/maths.py."),
     }
 
 

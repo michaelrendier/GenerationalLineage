@@ -8,7 +8,7 @@
 > Full story of d*: Ainulindale/wiki/17_alpha_omega_d_star.md; ~/.clauderc_canonical_maths @RCCM_FOUR_DSTAR; FourthAgePapers/DStarRG  
 
 
-The starting claim (`ValaQuenta/modules/h_rb_hat`, in the sibling ValaQuenta repository; **THEORETICAL** — the engine's own
+The starting claim (`ValaQuenta/engines/operators/h_rb_hat`, in the sibling ValaQuenta repository; **THEORETICAL** — the engine's own
 checks below are computed, they do not depend on it): `Ĥ_RB` has multiple
 σ-facets — σ→∞ is the **Fermat facet** (no rational solutions, the
 forbidden zone), σ=½ is the **Riemann facet** (the critical line, the zeta

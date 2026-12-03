@@ -71,7 +71,7 @@ dependency-legal — the engine reports the illegality rather than snapping to t
 nearest legal order.
 
 In the sibling repositories: `SedenionSpectralRelativity/emerger_spectrum.py` renders this as an SVG
-spectrograph (Sedenion-focused), and `ValaQuenta/modules/emerger/` is the
+spectrograph (Sedenion-focused), and `ValaQuenta/engines/sedenion_algebra/emerger/` is the
 Full-Engine-Protocol build.
 
 *Part of the [Manual](README.md) of the [Generational Lineage Engine](../README.md). Section numbers (§) are kept from the engine's original single-file tutorial so earlier citations stay valid.*

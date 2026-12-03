@@ -25,7 +25,7 @@ Two structural hop axes, merged:
 
     OPERATOR HOP   (descent -- Generational Lineage / lineage.py)
         the RSA HARDNESS COUNTER-OPERATORS. One per hardness, each also a
-        point on TuringStack/references/logistic_bifurcation_RSA.png v2:
+        point on TuringStack/references/rsa/logistic_bifurcation_RSA.png v2:
           Fermat            <-  p ~ q          (the pitchfork)
           trial division    <-  q small        (the floor branch)
           Pollard p-1       <-  p-1 smooth
