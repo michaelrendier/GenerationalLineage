@@ -1,5 +1,8 @@
 # The Generational Lineage Engine
 
+> **RETRACTED IN PART 2026-12-15 (ACA-021).** The claim that "the Generalized N-Shape Fermat Equation IS the Monster Group and its 70 siblings" / "the 71 VOAs are the complete Fermat N-shape map" / "the N-shape theorem (proved in FermatMonster v0.300)" is not supported by the code that was said to prove it: Fermat's equation never enters it, its coverage verdict is true for any input, and several verdicts are typed constants. The Niemeier gap mod 16 and the McKay decompositions are real arithmetic (recomputed in ValaQuenta nightmare_group); the Fermat reading of them is OPEN. Autopsy, replacement and tests: https://github.com/michaelrendier/ValaQuenta/blob/main/archive/ACA-021_fermat_monster_engine/README.md . The text below is kept as written.
+
+
 Session origin: 2026-07-17, arising directly out of a session testing this
 project's Cayley-Dickson/GF(2) machinery against SHA-1's published constants
 (a check case, part of a wider hypercomplex-maths exploration touching other
